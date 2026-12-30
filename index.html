@@ -4,14 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Greenden - Plant Store</title>
-
+    <title>Greenden | Educational Plant Store Demo</title>
     <script src="https://cdn.tailwindcss.com"></script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <script src="https://unpkg.com/lucide@latest"></script>
+   
 
     <style>
         body {
@@ -21,6 +20,10 @@
 </head>
 
 <body class="bg-white">
+    <div class="bg-amber-100 text-amber-950 text-center px-4 py-3 text-sm">
+    Educational project demo only. Not a real store.
+    No orders, payments or personal information are collected.
+</div>
 
     <!-- Navbar -->
     <nav class="bg-[#D1FAE5] p-4 flex justify-between items-center shadow">
@@ -79,7 +82,7 @@
         <div class="grid md:grid-cols-3 gap-10">
 
             <div class="border border-black p-4">
-                <i data-lucide="files" class="w-16 h-16 mx-auto"></i>
+               <div class="text-4xl mb-3">🌿</div>
 
                 <h3 class="text-xl font-semibold">larg assosment</h3>
 
@@ -92,7 +95,7 @@
             </div>
 
             <div class="border border-black p-4">
-                <i data-lucide="refresh-cw" class="w-16 h-16 mx-auto"></i>
+               <div class="text-4xl mb-3">🚚</div>
 
                 <h3 class="text-xl font-semibold">Free And Fast Shipping</h3>
 
@@ -105,7 +108,7 @@
             </div>
 
             <div class="border border-black p-4">
-                <i data-lucide="phone-call" class="w-16 h-16 mx-auto"></i>
+              <div class="text-4xl mb-3">☎️</div>
 
                 <h3 class="text-xl font-semibold">24/7</h3>
 
@@ -198,29 +201,21 @@
 
     </section>
 
-    <!-- Newsletter -->
-    <section id="contact" class="text-center py-10 px-5">
+    <!-- Educational demo information -->
+<section id="contact" class="text-center py-10 px-5">
+    <h2 class="text-3xl font-bold mb-4">
+        About This Demo
+    </h2>
 
-        <h2 class="text-3xl font-bold mb-7">
-            Join Our News Letter
-        </h2>
+    <p class="mb-3">
+        This plant-store website is a student learning project.
+    </p>
 
-        <p class="mb-4">
-            signn up our email newspaper to go on counts,update and more
-        </p>
-
-        <input
-            type="email"
-            class="border border-black rounded w-full md:w-4/5 p-3 mb-5"
-        >
-
-        <br>
-
-        <button class="bg-black text-white px-5 py-3 underline">
-            Subscribe
-        </button>
-
-    </section>
+    <p class="text-sm text-gray-600">
+        This is a visual demonstration only. It does not accept orders,
+        subscriptions, payments, or personal information.
+    </p>
+</section>
 
     <!-- Footer -->
     <footer class="bg-[#D1FAE5] p-8">
@@ -236,9 +231,6 @@
 
     </footer>
 
-    <script>
-        lucide.createIcons();
-    </script>
-
+    
 </body>
 </html>
